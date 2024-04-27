@@ -4,7 +4,7 @@
 
 ## **Regisztráció és bejelentkezés**
 
-### A regisztrációnál lehetséges errorok:
+### Regisztráció
 
 1. Ha nincs kitöltve minden mező, akkor egy felugró ablak szólít fel az összes mező kitöltésére.
 
@@ -26,7 +26,7 @@
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/859833be-087b-4520-b1dd-59b74ca9ceb4)
 
-### A bejelentkezésnél lehetséges errorok:
+### Bejelentkezés
 
 1. Ha nincs kitöltve minden mező, akkor egy felugró ablak szólít fel az összes mező kitöltésére.
 
@@ -42,7 +42,7 @@
 
 ## **Beállítások**
 
-### A webshop hozzáadásnál lehetséges errorok:
+### Webshop hozzáadás
 
 1. Ha a webshop hozzáadásnál nem tölti ki az Api kulcs mezőt, akkor erre egy felugró ablak figyelmezteti a felhasználót.
 
@@ -52,7 +52,7 @@
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/66c49594-9544-4c62-9f9b-48f550b804a9)
 
-### A jelszó változtatásánál lehetséges errorok:
+### Jelszó változtatás
 
 1. Ha nincs kitöltve minden mező, akkor egy felugró ablak szólít fel az összes mező kitöltésére.
 
@@ -72,7 +72,7 @@
 
 ## **Termékek**
 
-### A termékek rákattintásánál lévő input mezőnél lehetséges errorok:
+### Egyik termék
 
 1. Ha a megadott érték kevesebb mint 0, akkor erre egy felugró ablak figyelmeztet.
 
@@ -80,3 +80,12 @@
 
 Mivel ez az input mező number típusú, ezért szöveges bevitel nem lehetséges. A termékek lehetnek folyadékok is akár, ezért elfogadunk nem egész számot is mennyiségnek.
 
+# Android
+
+***
+
+## **Bejelentkezés**
+
+1. Ha nincs minden mező kitöltve, akkor erre egy felugró ablak figyelmeztet.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/e37c25d1-cc59-4048-9305-05f4af6962c4)
