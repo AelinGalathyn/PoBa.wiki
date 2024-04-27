@@ -70,6 +70,10 @@
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/30f15311-f9e9-488e-b391-d330cea62a0f)
 
+5. Ha a szerver nem válaszolna megfelelően, akkor erre egy felugró ablak jelenik meg.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/d05de8b1-f2e6-4f3c-8b2e-c3584361c981)
+
 ## **Termékek**
 
 ### Egyik termék
@@ -102,6 +106,40 @@ Ha a szerver valamilyen okból nem küld állapot ellenőrzést, akkor egy Toast
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2f58cd17-5bda-4548-8a65-36eb33040ebf)
 
-3. Ha a Backend szerver valamilyen okból nem küldene választ, akkor egy általános error ablak ugrik fel.
+3. Ha a Backend szerver valamilyen okból nem küldene választ, akkor egy általános Toast üzenet ugrik fel.
 
-![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/9e472565-33af-42b2-ba1d-c1c7d0465b7e)
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/c8693786-9b49-4392-93f7-8a38be03140c)
+
+## **Beállítások**
+
+### Webshop hozzáadás
+
+1. Ha a webshop hozzáadásnál nem tölti ki az Api kulcs mezőt, akkor erre egy Toast üzenet figyelmezteti a felhasználót.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/e23d86ee-7750-4f6f-957a-a540520dce53)
+
+2. Ha a megadott Api kulcs nem megfelelő formátumú, akkor erre egy Toast üzenet figyelmeztet.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/57f94c8e-9dad-40a9-a98a-83337a6a2934)
+
+### Jelszó változtatás
+
+1. Ha nincs kitöltve minden mező, akkor egy Toast üzenet szólít fel az összes mező kitöltésére.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/f5039f04-1efd-4cea-b450-e4a5e35f8768)
+
+2. Ha az új jelszó nem felel meg az elvárt formátumnak, akkor erről egy felugró ablak tájékoztat.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/40167901-3930-4569-9305-fd1326421afb)
+
+3. Ha az új jelszó megegyezik a megadott régi jelszóval, akkor erre egy felugró ablak hívja fel a figyelmet.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/14082697-1724-4116-a8cf-088534d1bacd)
+
+4. Ha a régi jelszó helytelen, akkor erre egy felugró ablak szólít fel.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/917dbfc9-3a7c-44b9-9592-31eb1cf7b84f)
+
+5. Ha a szerver nem válaszolna megfelelően, akkor erre egy Toast üzenet kerül megjelenítésre.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/19adba34-2390-4434-9ccd-413f6c57ff62)
