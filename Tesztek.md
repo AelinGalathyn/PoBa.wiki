@@ -143,3 +143,11 @@ Ha a szerver valamilyen okból nem küld állapot ellenőrzést, akkor egy Toast
 5. Ha a szerver nem válaszolna megfelelően, akkor erre egy Toast üzenet kerül megjelenítésre.
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/19adba34-2390-4434-9ccd-413f6c57ff62)
+
+## **Termékek**
+
+### Egyik termék
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/622b0931-340f-4b60-a0a7-7f50087b14c7)
+
+Mivel ez az input mező number típusú, ezért szöveges bevitel nem lehetséges. A termékek lehetnek folyadékok is akár, ezért elfogadunk nem egész számot is mennyiségnek. Negatív számot nem enged bevitelnek, úgyhogy annak se kell külön teszt eset.
