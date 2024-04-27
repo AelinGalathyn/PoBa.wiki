@@ -4,7 +4,7 @@
 
 ## **Regisztráció és bejelentkezés**
 
-# A ### Regisztráció # -nál lehetséges errorok:
+### A regisztrációnál lehetséges errorok:
 
 1. Ha nincs kitöltve minden mező, akkor egy felugró ablak szólít fel az összes mező kitöltésére.
 
