@@ -86,6 +86,22 @@ Mivel ez az input mező number típusú, ezért szöveges bevitel nem lehetsége
 
 ## **Bejelentkezés**
 
+### Bejelentkezés
+
+Ha a szerver valamilyen okból nem küld állapot ellenőrzést, akkor egy felugrü ablak tájékoztat erről.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/55d3b1c7-b68f-4bea-a3ec-f9c7b27ad3f0)
+
+### Egyszeri bejelentkezés
+
 1. Ha nincs minden mező kitöltve, akkor erre egy felugró ablak figyelmeztet.
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/e37c25d1-cc59-4048-9305-05f4af6962c4)
+
+2. Ha a felhasználónév vagy jelszó bármelyike nem helyes, akkor erre egy felugró ablak figyelmeztet.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2a0de112-792f-4c03-ba48-dbff76a5660c)
+
+3. Ha a Backend szerver valamilyen okból nem küldene választ, akkor egy általános error ablak ugrik fel.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/9e472565-33af-42b2-ba1d-c1c7d0465b7e)
