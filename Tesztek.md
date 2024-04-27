@@ -88,19 +88,19 @@ Mivel ez az input mező number típusú, ezért szöveges bevitel nem lehetsége
 
 ### Bejelentkezés
 
-Ha a szerver valamilyen okból nem küld állapot ellenőrzést, akkor egy felugrü ablak tájékoztat erről.
+Ha a szerver valamilyen okból nem küld állapot ellenőrzést, akkor egy Toast üzenet tájékoztat erről.
 
-![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/55d3b1c7-b68f-4bea-a3ec-f9c7b27ad3f0)
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/def339f2-f7e0-441c-bf76-da8a8f059285)
 
 ### Egyszeri bejelentkezés
 
-1. Ha nincs minden mező kitöltve, akkor erre egy felugró ablak figyelmeztet.
+1. Ha nincs minden mező kitöltve, akkor erre egy Toast üzenet figyelmeztet.
 
-![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/e37c25d1-cc59-4048-9305-05f4af6962c4)
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/b4f210c1-db0c-4de8-a479-0eef003b950e)
 
-2. Ha a felhasználónév vagy jelszó bármelyike nem helyes, akkor erre egy felugró ablak figyelmeztet.
+2. Ha a felhasználónév vagy jelszó bármelyike nem helyes, akkor erre egy Toast üzenet figyelmeztet.
 
-![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2a0de112-792f-4c03-ba48-dbff76a5660c)
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2f58cd17-5bda-4548-8a65-36eb33040ebf)
 
 3. Ha a Backend szerver valamilyen okból nem küldene választ, akkor egy általános error ablak ugrik fel.
 
