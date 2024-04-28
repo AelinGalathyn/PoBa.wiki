@@ -56,3 +56,8 @@ Alap állapotában 2 darab vonalas ábrát láthatunk a Statisztika alatt, melye
 
 Itt láthatjuk, amint mind a 2 ábra állapota át lett váltva a kapcsolók segítségével.
 
+### Oldal sáv
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/c7b28b0b-674a-45c7-8156-319868f267a6)
+
+Az oldal sávon található a weboldal navigációja, ahol van egy a képen is beaktivált kapcsoló, melyen megjelenítődik az összes a felhasználóhoz kapcsolt webshop, melyek között kattintással tudd váltogatni dinamikusan. Ezen felül dinamikusan van megjelenítve rajta az aktuális felhasználó neve.
