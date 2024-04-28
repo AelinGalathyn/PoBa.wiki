@@ -60,4 +60,20 @@ Itt láthatjuk, amint mind a 2 ábra állapota át lett váltva a kapcsolók seg
 
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/c7b28b0b-674a-45c7-8156-319868f267a6)
 
-Az oldal sávon található a weboldal navigációja, ahol van egy a képen is beaktivált kapcsoló, melyen megjelenítődik az összes a felhasználóhoz kapcsolt webshop, melyek között kattintással tudd váltogatni dinamikusan. Ezen felül dinamikusan van megjelenítve rajta az aktuális felhasználó neve.
+Az oldal sávon található a weboldal navigációja, ahol van egy a képen is beaktivált kapcsoló, melyen megjelenítődik az összes a felhasználóhoz kapcsolt webshop, melyek között kattintással tudd váltogatni dinamikusan. Ezen felül dinamikusan van megjelenítve rajta az aktuális felhasználó neve, illetve a weboldal logója, mely rákattintással azonnal visszavisz a főoldalra.
+
+## Rendelések oldal
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/5c3b8f7c-c3ac-4139-a8d3-0760e07442c9)
+
+A Rendelések menüpontra rákattintva az oldalsávról a Rendelések fülön találjuk magunkat.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/d0bdf0d3-2a80-4cef-b1e1-2ec6ac403680)
+
+Itt látható, ahogy az egér mozgatásával láthatjuk aktuálisan melyik rendelés felett vagyunk, amely egyben jelzi is a felhasználónak, hogy ez egy kattintható felület.
+
+### Rendelés
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/7635d245-aea7-4438-9150-23bdd0f35b46)
+
+A rendelésre való kattintás után az adott rendelésnek az oldalán találhatjuk magunkat, ahol olyan hasznos információkat tudhatunk meg a rendelésről, mint a megrendelő adatai, a rendelésben található termékek minimális adatai illetve egy vissza nyíl ikon szolgál arra, hogy a Rendelések fülre vissza tudjunk térni.
