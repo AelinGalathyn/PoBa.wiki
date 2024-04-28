@@ -219,3 +219,7 @@ A plusz gombra kattintva a webshopok listájáról ez az ablak tárul elénk.
 ![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/7ab34845-c098-4117-adaf-d6097c270488)
 
 A kötelező webshopok listájára visszanavigáló nyíl ikonon kívül egy beviteli mező áll készen egy Api kulcson keresztül az új webshop hozzáadásához.
+
+# **Köszönjük szépen, hogy végig olvastad ezt a wikit! Reméljük minimálisan legalább minden úgy működik Nálad is mint ami itt le van írva.**
+
+_Laukó Szandra Szabina és Pál Csenge_
