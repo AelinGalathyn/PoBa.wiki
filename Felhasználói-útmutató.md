@@ -127,3 +127,95 @@ Itt látható, ahogy a beviteli mezőkben megadott helyes adatokkal könnyedén 
 3.. **Kijelentkezés**
 
 A Kijelentkezés menüpontra rákattintva az oldalsávról a felhasználó ismét a Bejelentkezés oldalon találja magát.
+
+# Android kliens
+
+***
+
+## Bejelentkezés
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/168fdbb9-4d3e-4acb-98a2-32cf46c72845)
+
+Ez az oldal fogadja először a felhasználót amint elindítja az Appot.
+
+## Egyszeri bejelentkezés
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/5ca5b6be-ec95-45aa-9a77-e17e79ec2d59)
+
+Ez az oldal jelenik meg minden első felhasználónak, aki elindítja az Appot, utána viszont az applikáció megjegyzi a beléptetési adatokat automatikusan a könnyebb használatért és az első oldalon lévő bejelentkezés gomb után egyből a Főoldalra dobja a felhasználót.
+
+## Főoldal
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2ed8503c-bc5e-492b-810e-4673958013e3)
+
+Sikeres bejelentkezés után a Főoldalon találjuk magunkat, mely az egyértelmű Termékek és Rendelések gombokon kívül egy felhasználó ikont is tartalmaz, ami egy oldalsó menüt hoz fel a képernyőre.
+
+### Oldalsó menü
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/f2edff2b-c7db-4ff6-9fbe-20aaf18f2a6f)
+
+Ezen az oldalsó menün találhatóak olyan dinamikus és fontos információk, mint a felhasználónév, illetve egy legördülő menüben a felhasználói webshopok, melyekre kattintva könnyedén lehet köztük váltogatni. Emellett különböző menüpontok segítenek a navigációban, illetve egy utolsó menüpont a Kijelentkezésre, mely visszadob a Bejelentkezés oldalra.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/9d86d069-9058-4218-ad91-676de7f42019)
+
+## Rendelések
+
+Vagy a Főoldal oldalsó menüjéből, vagy a Főoldalon található Rendelések gombon keresztül, de erre a Rendelések oldalra lehet navigálni.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/9e1cba0a-7dfd-422b-a768-3f6c2e289e9a)
+
+Az oldalon található kártyákból álló rendelések lista mellett egy nyíl ikon is található, amely vissza tudja navigálni a felhasználót a Főoldalra.
+Ezen kívül ha hozzáér az egyik rendeléshez a felhasználó, akkor megnyílik ahhoz a Rendeléshez kapcsolódó Rendelés oldal.
+
+### Rendelés
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/2ec6f9b5-be76-48a8-9f4e-989725a05c15)
+
+Az ilyen rendelés oldalon rengeteg hasznos információ található a Rendelésről, de koránt sem annyi, mint a fő funkcionalitást élvező webes felületen.
+
+## Termékek
+
+Vagy a Főoldal oldalsó menüjéből, vagy a Főoldalon található Termékek gombon keresztül, de erre a Termékek oldalra lehet navigálni.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/5717927a-d68c-4cf8-b2f0-45a554e384a4)
+
+Az oldalon található kártyákból álló termékek lista mellett egy nyíl ikon is található, amely vissza tudja navigálni a felhasználót a Főoldalra.
+Ezen kívül ha hozzáér az egyik termékhez a felhasználó, akkor megnyílik ahhoz a Termékhez kapcsolódó Rendelés oldal.
+
+### Termék
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/e4429f1e-ef3a-4c69-b83e-564cb0dc61b0)
+
+Az ilyen termék oldalon rengeteg hasznos információ található a Termékről, de koránt sem annyi, mint a fő funkcionalitást élvező webes felületen, ahol ugyanügy, mint ezen az oldalon található egy beviteli mező a termékek mennyiségének módosítására.
+
+## Beállítások
+
+Ha a Főoldalon lévő oldalsó menüsávból kiválasztjuk a Beállítások menüpontot, akkor ezen az oldalon találjuk magunkat.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/1ade80bf-45cb-4d6c-8b38-70bcfb76463a)
+
+Itt 2 lehetőség közül választhatunk, melyek mindegyike egy másik oldalra fog navigálni minket.
+
+### Jelszó változtatás
+
+A jelszó megváltoztatása gombra kattintva ezen az oldalon találjuk magunkat.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/a75414a6-586e-4118-892d-0453fcf0de4e)
+
+A könnyebb kitöltés érdekében a régi jelszó beviteli mezője nem titkosított. Itt is található egy vissza nyíl ikon, amely visszanavigál minket a Beállítások oldalra.
+
+### Webshopok kezelése
+
+A visszanavigálás után ha a webshopok szerkesztése gombra nyomunk, akkor ez az oldal tárul elénk.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/6d1b761c-e3ee-4277-8959-40c2267de987)
+
+A szokásos visszanavigáló nyíl mellett egy lista is található a kijelzőn egy plusz gombbal a végén. A listában lévő piros kuka ikonok segítségével egyszerűen eltávolítható bármelyik webshop. A plusz gombra kattintva viszont egy új ablak tárul elénk.
+
+**Webshop hozzáadás**
+
+A plusz gombra kattintva a webshopok listájáról ez az ablak tárul elénk.
+
+![image](https://github.com/AelinGalathyn/PoBa/assets/114151999/7ab34845-c098-4117-adaf-d6097c270488)
+
+A kötelező webshopok listájára visszanavigáló nyíl ikonon kívül egy beviteli mező áll készen egy Api kulcson keresztül az új webshop hozzáadásához.
